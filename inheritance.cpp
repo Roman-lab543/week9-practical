@@ -81,7 +81,7 @@ myCircle.displayCircleInfo(); // Unique method from Circle
 cout << "\n--- Creating a Rectangle ---" << endl;
 Rectangle myRect("Blue", 4.0, 6.0);
 myRect.displayColor(); // Inherited method from Shape
-myRect.displayRectangleInfo(); // Unique method from Rectangle
+myRect.displayRectangleInfo(); // Unique method from RectangleS
 
 return 0;
 }
